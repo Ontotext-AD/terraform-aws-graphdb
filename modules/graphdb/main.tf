@@ -15,6 +15,7 @@ data "aws_ami" "graphdb" {
 
   owners      = var.override_owner_id != null ? [var.override_owner_id] : ["679593333241"]
   most_recent = true
+  include_deprecated = true
 
   filter {
     name   = "name"
