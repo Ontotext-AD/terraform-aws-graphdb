@@ -1,0 +1,13 @@
+# Migrated from the tfsec.yml exclusions
+
+# Rule: Load balancer is exposed publicly (tfsec: aws-elb-alb-not-public)
+# Reason: We want to access it by default
+AVD-AWS-0053
+
+# Rule: S3 bucket does not have logging enabled (tfsec: aws-s3-enable-bucket-logging)
+# Reason: Bucket logging depends on the deployment/use case, should be provided additionally with aws_s3_bucket_logging
+AVD-AWS-0089
+
+# Rule: Security group rule allows unrestricted egress to any IP address (tfsec: aws-ec2-no-public-egress-sgr)
+# Reason: We want GraphDB to access the internet by default
+AVD-AWS-0104
